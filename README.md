@@ -3,6 +3,7 @@
 Medición del riesgo de mercado de una cartera de USD 100 000 en acciones ligadas al Perú, con tres métodos de **Value at Risk (VaR)** y **Expected Shortfall (ES)**, primero en Excel y luego en Python, validados con un **backtesting de 1 247 días**. La pregunta: **¿cuánto puede perder esta cartera en un mal día, y qué método lo mide mejor?**
 
 **Stack:** Excel (MMULT, PERCENTIL) · Python (pandas, NumPy, SciPy, Matplotlib) · API del BCRP
+
 **Periodo:** 4 ene 2021 a 18 dic 2026 (1 497 rendimientos diarios)
 
 ![Distribución de rendimientos y VaR](img/histograma_var.png)
